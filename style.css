@@ -1,0 +1,169 @@
+:root{--green:#046a4e;--deep:#022c22;--gold:#d4af37;--gold2:#f5dc8a;--white:#fff;--soft:#f6f4ec;--text:#26352f;--shadow:0 18px 40px rgba(2,44,34,.14)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Poppins',sans-serif;color:var(--text);background:var(--white);line-height:1.7;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.arabic{font-family:'Amiri',serif;font-size:1.8rem;color:var(--gold);direction:rtl}
+
+/* Buttons */
+.btn{display:inline-block;padding:12px 28px;border-radius:50px;border:2px solid transparent;font:600 .95rem 'Poppins',sans-serif;cursor:pointer;text-align:center;transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-4px);box-shadow:0 12px 25px rgba(0,0,0,.25)}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--deep)}
+.btn-green{background:var(--green);color:#fff}
+.btn-outline{border-color:#fff;color:#fff}
+
+/* Navbar */
+.navbar{position:fixed;inset:0 0 auto;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:rgba(2,44,34,.88);backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid rgba(212,175,55,.4);transition:padding .3s}
+.navbar.scrolled{padding:8px 5%;box-shadow:var(--shadow)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--gold);line-height:1.2}
+.logo small{display:block;font-weight:300;font-size:.65rem;color:#fff}
+.logo-icon{font-size:2rem}
+.navbar nav{display:flex;align-items:center;gap:24px;font-size:.92rem}
+.navbar nav a:not(.btn):hover{color:var(--gold)}
+.navbar nav .btn{padding:8px 20px}
+.menu-btn{display:none;background:none;border:0;color:var(--gold);font-size:1.8rem;cursor:pointer}
+
+/* Hero */
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:40px;text-align:center;color:#fff;padding:120px 5% 60px;background:linear-gradient(rgba(2,30,24,.72),rgba(2,44,34,.62)),url('images/makkah.jpg') center/cover no-repeat;perspective:1000px}
+.hero-content{max-width:880px;animation:rise 1.2s ease both}
+.hero h1{font-size:clamp(2rem,5vw,3.8rem);line-height:1.25;margin:10px 0 16px;text-shadow:0 6px 20px rgba(0,0,0,.5)}
+.hero h1 span{color:var(--gold2)}
+.btn-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.float-cards{display:flex;gap:24px;flex-wrap:wrap;justify-content:center;transform-style:preserve-3d}
+.float-card{min-width:200px;padding:20px;border-radius:20px;background:rgba(255,255,255,.13);border:1px solid rgba(245,220,138,.55);backdrop-filter:blur(10px);box-shadow:0 20px 40px rgba(0,0,0,.35);animation:float 5s ease-in-out infinite}
+.float-card:nth-child(2){animation-delay:-1.6s}.float-card:nth-child(3){animation-delay:-3.2s}
+.float-card strong,.float-card b{font-size:2rem;color:var(--gold2)}
+.float-card span{display:block}
+@keyframes float{0%,100%{transform:translateY(0) rotateX(6deg) rotateY(-8deg)}50%{transform:translateY(-16px) rotateX(-4deg) rotateY(8deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(50px) rotateX(-20deg)}to{opacity:1;transform:none}}
+
+/* Sections */
+.section{padding:90px 5%}
+.soft{background:var(--soft)}
+.dark{background:radial-gradient(circle at top,#07805f,var(--deep));color:#fff}
+.title{text-align:center;margin-bottom:45px}
+.title h2{font-size:clamp(1.6rem,3.5vw,2.4rem);color:var(--green)}
+.title h2::after{content:'';display:block;width:80px;height:4px;background:var(--gold);margin:8px auto;border-radius:4px}
+.dark .title h2{color:#fff}
+.grid{display:grid;gap:30px;max-width:1200px;margin:0 auto;perspective:1200px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+
+/* Cards + 3D */
+.card{position:relative;background:#fff;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(212,175,55,.3);transform-style:preserve-3d;transition:transform .2s ease-out,box-shadow .3s,opacity .6s}
+.card:hover{box-shadow:0 30px 60px rgba(2,44,34,.28);border-color:var(--gold)}
+.card>img{width:100%;height:210px;object-fit:cover}
+.card>img.tall{height:320px}
+.card-body{padding:24px}
+.card h3{color:var(--green)}
+
+/* Packages */
+.filters{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:35px}
+.filters button{padding:9px 24px;border-radius:30px;border:2px solid var(--green);background:#fff;color:var(--green);font:500 .9rem 'Poppins',sans-serif;cursor:pointer}
+.filters button.active{background:var(--green);color:#fff}
+.package{display:flex;flex-direction:column}
+.package .card-body{flex:1;display:flex;flex-direction:column}
+.package.hide{display:none}
+.popular{border:3px solid var(--gold)}
+.badge{position:absolute;top:14px;right:14px;z-index:2;background:var(--gold);color:var(--deep);padding:5px 16px;border-radius:30px;font-size:.8rem;font-weight:600}
+.price{font-size:2rem;font-weight:700;color:#a8841c}
+.meta{font-size:.88rem;margin-bottom:14px}
+.ticks{list-style:none;margin:8px 0 22px;flex:1}
+.ticks li::before{content:'✓';color:var(--green);font-weight:700;margin-right:10px}
+
+/* Calculator + Form */
+.glass{background:rgba(255,255,255,.09);border:1px solid rgba(245,220,138,.4);border-radius:24px;padding:32px;backdrop-filter:blur(10px);box-shadow:0 25px 50px rgba(0,0,0,.3);margin:0 auto}
+.calc{max-width:520px;display:grid;gap:18px}
+.form{max-width:800px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:grid;gap:6px;font-size:.9rem}
+input,select{width:100%;padding:12px 14px;border-radius:12px;border:2px solid transparent;font:400 .95rem 'Poppins',sans-serif;color:var(--text);background:#fff}
+input:focus,select:focus{outline:none;border-color:var(--gold)}
+.total{text-align:center}
+.total strong{display:block;font-size:2.4rem;color:var(--gold2)}
+.full{grid-column:1/-1}
+.booking-bg{background:linear-gradient(rgba(2,44,34,.88),rgba(2,44,34,.9)),url('images/madinah.jpg') center/cover}
+
+/* Timeline */
+.timeline{list-style:none;max-width:900px;margin:0 auto;position:relative}
+.timeline::before{content:'';position:absolute;left:50%;top:0;bottom:0;width:3px;background:var(--gold)}
+.timeline li{position:relative;width:50%;padding:0 34px 24px 0;text-align:right}
+.timeline li:nth-child(even){margin-left:50%;padding:0 0 24px 34px;text-align:left}
+.timeline li::after{content:'';position:absolute;top:22px;right:-8px;width:16px;height:16px;border-radius:50%;background:var(--green);border:3px solid var(--gold2)}
+.timeline li:nth-child(even)::after{left:-8px;right:auto}
+.timeline div{background:#fff;padding:14px 20px;border-radius:16px;box-shadow:var(--shadow)}
+.timeline strong{color:var(--green);display:block}
+
+/* Ziyarat, Gallery, Docs, Reviews, FAQ */
+.ph{height:220px;background:linear-gradient(135deg,var(--green),var(--deep));display:grid;place-items:center;overflow:hidden}
+.ph span{grid-area:1/1;font:700 2rem 'Amiri',serif;color:var(--gold2)}
+.ph img{grid-area:1/1;width:100%;height:220px;object-fit:cover;z-index:1}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1200px;margin:0 auto}
+.gallery img{width:100%;height:280px;object-fit:cover;border-radius:18px;cursor:zoom-in;transition:transform .4s,box-shadow .4s}
+.gallery img:hover{transform:perspective(800px) rotateY(5deg) scale(1.03);box-shadow:var(--shadow)}
+.gallery .wide{grid-column:span 2}
+.doc,.quote{padding:30px;text-align:center}
+.icon{font-size:3rem}
+.quote em{font-size:.75rem;background:var(--soft);padding:3px 12px;border-radius:20px}
+.stars{color:var(--gold);font-size:1.3rem;margin:8px 0}
+.quote cite{display:block;margin-top:14px;font-weight:600;color:var(--green)}
+.faq{max-width:800px;margin:0 auto}
+.faq details{border:1px solid rgba(212,175,55,.5);border-radius:14px;margin-bottom:14px;padding:16px 22px;background:#fff}
+.faq summary{cursor:pointer;font-weight:600;color:var(--green);list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:'+';color:var(--gold);font-size:1.4rem;line-height:1}
+.faq details[open] summary::after{content:'−'}
+.faq details p{margin-top:10px;animation:rise .4s ease}
+
+/* Footer, WhatsApp, Popups */
+footer{background:var(--deep);color:#fff;padding:60px 5% 100px}
+footer h3,footer h4{color:var(--gold)}
+.credits{max-width:1200px;margin:35px auto 0;font-size:.75rem;opacity:.75}
+.credits a{text-decoration:underline;margin-right:10px}
+.copy{text-align:center;margin-top:20px;font-size:.85rem}
+.whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:90;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 25px rgba(0,0,0,.3);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.7)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.modal{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.75);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;visibility:hidden;transition:.3s}
+.modal.show{opacity:1;visibility:visible}
+.modal-box{background:#fff;border-radius:24px;padding:36px;text-align:center;max-width:430px;border-top:6px solid var(--gold)}
+.modal-box .btn{margin:14px 4px 0}
+.check{width:70px;height:70px;margin:0 auto 16px;border-radius:50%;background:var(--green);color:#fff;font-size:2.4rem;display:grid;place-items:center}
+#lightbox img{max-height:85vh;border-radius:14px}
+
+/* Scroll animation */
+.reveal{opacity:0;translate:0 50px;transition:opacity .7s,translate .7s,transform .2s ease-out}
+.reveal.visible{opacity:1;translate:0 0}
+
+/* Responsive */
+@media(max-width:980px){
+  .menu-btn{display:block}
+  .navbar nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--deep);padding:20px;display:none}
+  .navbar nav.open{display:flex}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:650px){
+  .section{padding:65px 16px}
+  .grid-3,.grid-2,.form,.gallery{grid-template-columns:1fr}
+  .gallery .wide{grid-column:auto}
+  .float-card{min-width:100%}
+  .timeline::before{left:8px}
+  .timeline li,.timeline li:nth-child(even){width:100%;margin:0;padding:0 0 18px 34px;text-align:left}
+  .timeline li::after,.timeline li:nth-child(even)::after{left:1px;right:auto}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* 3D tilt on hover (works even without JavaScript) */
+.card.tilt:hover{
+  transform:perspective(900px) rotateX(5deg) rotateY(-7deg) translateY(-10px);
+}
+/* 3D tilt: itinerary boxes */
+.timeline li>div{transition:transform .3s,box-shadow .3s}
+.timeline li>div:hover{
+  transform:perspective(700px) rotateX(6deg) rotateY(-8deg) translateY(-6px);
+  box-shadow:0 25px 45px rgba(2,44,34,.28);
+}
+
+/* 3D tilt: booking form (gentle, so it stays easy to use) */
+#bookingForm{transition:transform .4s}
+#bookingForm:hover{transform:perspective(1200px) rotateX(2deg) rotateY(-3deg) translateY(-6px)}
+
+/* keep the form flat while typing */
+#bookingForm:focus-within{transform:none}

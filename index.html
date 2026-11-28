@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOOR E HARAM Travels - Umrah &amp; Hajj Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 1. NAVBAR -->
+<header class="navbar" id="navbar">
+  <a href="#home" class="logo"><span class="logo-icon">☪</span><span>NOOR E HARAM<small>Umrah &amp; Hajj Services</small></span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav id="navLinks">
+    <a href="#home">Home</a><a href="#packages">Packages</a><a href="#hotels">Hotels</a>
+    <a href="#ziyarat">Ziyarat</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    <a href="#booking" class="btn btn-gold">Book Now</a>
+  </nav>
+</header>
+
+<!-- 2. HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="arabic">لَبَّيْكَ ٱللَّٰهُمَّ لَبَّيْكَ</p>
+    <h1>Your Journey To The <span>House Of Allah</span> Starts Here</h1>
+    <p>Umrah packages from Pakistan with visa, flights, hotels and guided Ziyarat.</p>
+    <div class="btn-row">
+      <a href="#packages" class="btn btn-gold">View Packages</a>
+      <a class="btn btn-outline wa-link" target="_blank" rel="noopener">WhatsApp Us</a>
+    </div>
+  </div>
+  <!-- Keep these claims only if they are true for your agency -->
+  <div class="float-cards">
+    <div class="float-card"><strong data-count="5000">5000</strong><b>+</b><span>Happy Pilgrims</span></div>
+    <div class="float-card"><strong data-count="10">10</strong><span>Years Experience</span></div>
+    <div class="float-card"><strong>✔</strong><span>Govt Approved</span></div>
+  </div>
+</section>
+
+<!-- 3. PACKAGES -->
+<section class="section" id="packages">
+  <div class="title"><p class="arabic">بَاقَاتُ الْعُمْرَة</p><h2>Our Umrah Packages</h2><p>Prices are per person.</p></div>
+  <div class="filters">
+    <button class="active" data-filter="all">All</button>
+    <button data-filter="economy">Economy</button>
+    <button data-filter="standard">Standard</button>
+    <button data-filter="vip">VIP</button>
+  </div>
+  <div class="grid grid-3" id="packageGrid">
+    <article class="card package tilt" data-type="economy">
+      <img src="images/family.jpg" alt="Family travelling for Umrah">
+      <div class="card-body">
+        <h3>Economy</h3>
+        <div class="price">Rs 285,000</div>
+        <p class="meta">15 Days • 3 Star • Sharing • 500m from Haram</p>
+        <h4>What's Included</h4>
+        <ul class="ticks"><li>Umrah Visa</li><li>Return Air Ticket</li><li>3 Star Hotel, Sharing Room</li><li>Transport</li><li>Ziyarat Tour</li></ul>
+        <button class="btn btn-green book-btn" data-package="economy">Book This Package</button>
+      </div>
+    </article>
+    <article class="card package popular tilt" data-type="standard">
+      <div class="badge">★ Most Popular</div>
+      <img src="images/makkah.jpg" alt="The Kaaba in Masjid al-Haram">
+      <div class="card-body">
+        <h3>Standard</h3>
+        <div class="price">Rs 345,000</div>
+        <p class="meta">15 Days • 4 Star • Quad Room • 300m from Haram</p>
+        <h4>What's Included</h4>
+        <ul class="ticks"><li>Umrah Visa</li><li>Return Air Ticket</li><li>4 Star Hotel, Quad Room</li><li>AC Transport</li><li>Guided Ziyarat Tour</li></ul>
+        <button class="btn btn-gold book-btn" data-package="standard">Book This Package</button>
+      </div>
+    </article>
+    <article class="card package tilt" data-type="vip">
+      <img src="images/hotel.jpg" alt="Luxury room with Haram view">
+      <div class="card-body">
+        <h3>VIP 5 Star</h3>
+        <div class="price">Rs 485,000</div>
+        <p class="meta">15 Days • 5 Star Clock Tower • Haram View • Double Room</p>
+        <h4>What's Included</h4>
+        <ul class="ticks"><li>Umrah Visa</li><li>Return Air Ticket</li><li>Clock Tower Hotel, Haram View</li><li>Private Transport</li><li>Private Ziyarat Guide</li></ul>
+        <button class="btn btn-green book-btn" data-package="vip">Book This Package</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 4. CALCULATOR -->
+<section class="section dark" id="calculator">
+  <div class="title"><p class="arabic">حَاسِبَةُ السِّعْر</p><h2>Package Calculator</h2></div>
+  <div class="calc glass">
+    <label>Select Package
+      <select id="calcPackage">
+        <option value="economy">Economy - Rs 285,000</option>
+        <option value="standard" selected>Standard - Rs 345,000</option>
+        <option value="vip">VIP 5 Star - Rs 485,000</option>
+      </select>
+    </label>
+    <label>Number of Persons
+      <input type="number" id="calcPersons" min="1" max="50" value="1">
+    </label>
+    <div class="total">Total Price<strong id="calcTotal" aria-live="polite">Rs 345,000</strong></div>
+    <button class="btn btn-gold" id="calcBook">Book Now</button>
+  </div>
+</section>
+
+<!-- 5. HOTELS -->
+<section class="section" id="hotels">
+  <div class="title"><p class="arabic">الْفَنَادِق</p><h2>Your Hotels</h2><p>Images are illustrative.</p></div>
+  <div class="grid grid-2">
+    <article class="card tilt"><img class="tall" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmUfmZbBLEQFErGENc6LHFZEqnGqn9piY2nS_Ncnvj98YkkwI0Vdsqy_u1&s=10" alt="Makkah hotel room">
+      <div class="card-body"><h3>Makkah Hotel — 7 Nights</h3><p>Comfortable stay close to Masjid al-Haram. Distance and star rating follow your package.</p></div></article>
+    <article class="card tilt"><img class="tall" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRBR3zLVuvnrmg6vZhpzeKjHFwhdRb5zykEGAEf3pfqbiq5cKje-Y6QM8&s=10" alt="Masjid an-Nabawi with the Green Dome">
+      <div class="card-body"><h3>Madinah Hotel — 7 Nights</h3><p>Peaceful stay near Masjid an-Nabawi, so every prayer is within easy reach.</p></div></article>
+  </div>
+</section>
+
+<!-- 6. ITINERARY (filled by script.js) -->
+<section class="section soft" id="itinerary">
+  <div class="title"><p class="arabic">بَرْنَامَجُ الرِّحْلَة</p><h2>15 Day Itinerary</h2></div>
+  <ol class="timeline" id="timeline"></ol>
+</section>
+
+<!-- 7. ZIYARAT -->
+<section class="section" id="ziyarat">
+  <div class="title"><p class="arabic">الزِّيَارَات</p><h2>Ziyarat Places</h2></div>
+  <div class="grid grid-3">
+
+    <article class="card tilt">
+      <div class="ph"><span>مَسْجِد قُبَاء</span><img src="images/quba.jpg" alt="Masjid Quba" onerror="this.remove()"></div>
+      <div class="card-body"><h3>Masjid Quba</h3><p>The first mosque built in Islam.</p></div>
+    </article>
+
+    <article class="card tilt">
+      <div class="ph"><span>جَبَل أُحُد</span><img src="images/uhud.jpg" alt="Jabal Uhud" onerror="this.remove()"></div>
+      <div class="card-body"><h3>Jabal Uhud</h3><p>Site of the Battle of Uhud.</p></div>
+    </article>
+
+    <article class="card tilt">
+      <div class="ph"><span>الْبَقِيع</span><img src="images/baqi.jpg" alt="Jannat ul Baqi" onerror="this.remove()"></div>
+      <div class="card-body"><h3>Jannat ul Baqi</h3><p>Resting place of many family members and Companions of the Prophet ﷺ.</p></div>
+    </article>
+
+    <article class="card tilt">
+      <div class="ph"><span>مَسْجِد الْقِبْلَتَيْن</span><img src="images/qiblatain.jpg" alt="Masjid Qiblatain" onerror="this.remove()"></div>
+      <div class="card-body"><h3>Masjid Qiblatain</h3><p>Associated with the change of Qibla to the Kaaba.</p></div>
+    </article>
+
+    <article class="card tilt">
+      <div class="ph"><span>غَار حِرَاء</span><img src="images/hira.jpg" alt="Cave Hira" onerror="this.remove()"></div>
+      <div class="card-body"><h3>Cave Hira</h3><p>Where the first revelation came.</p></div>
+    </article>
+
+    <article class="card tilt">
+      <div class="ph"><span>جَبَل الرَّحْمَة</span><img src="images/rehmat.jpg" alt="Jabal Rehmat" onerror="this.remove()"></div>
+      <div class="card-body"><h3>Jabal Rehmat</h3><p>The Mount of Mercy in Arafat.</p></div>
+    </article>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section soft" id="gallery">
+  <div class="title"><p class="arabic">مَعْرِضُ الصُّوَر</p><h2>Gallery</h2><p>Click a photo to enlarge.</p></div>
+  <div class="gallery">
+    <img class="wide" src="images/makkah.jpg" alt="Pilgrims around the Kaaba">
+    <img src="images/hotel.jpg" alt="Hotel room with Haram view">
+    <img src="images/family.jpg" alt="Family at the airport">
+    <img class="wide" src="images/madinah.jpg" alt="Masjid an-Nabawi at dusk">
+  </div>
+</section>
+
+<!-- 8. BOOKING -->
+<section class="section dark booking-bg" id="booking">
+  <div class="title"><p class="arabic">اِحْجِزِ الْآن</p><h2>Booking Form</h2></div>
+  <form class="glass form" id="bookingForm">
+    <label>Full Name<input name="name" required placeholder="Your name"></label>
+    <label>WhatsApp Number<input name="whatsapp" type="tel" required pattern="[0-9+\- ]{10,16}" placeholder="03XX XXXXXXX"></label>
+    <label>Passport Number<input name="passport" required pattern="[A-Za-z0-9]{6,12}" placeholder="AB1234567"></label>
+    <label>Package
+      <select name="package" id="formPackage" required>
+        <option value="economy">Economy</option><option value="standard" selected>Standard</option><option value="vip">VIP 5 Star</option>
+      </select>
+    </label>
+    <label>Travel Date<input name="date" id="travelDate" type="date" required></label>
+    <label>Persons<input name="persons" id="formPersons" type="number" min="1" max="50" value="1" required></label>
+    <button type="submit" class="btn btn-gold full">Submit Booking</button>
+  </form>
+</section>
+
+<!-- 9. DOCUMENTS -->
+<section class="section" id="documents">
+  <div class="title"><p class="arabic">الْوَثَائِقُ الْمَطْلُوبَة</p><h2>Documents Required</h2></div>
+  <div class="grid grid-3">
+    <div class="card doc tilt"><div class="icon">🛂</div><h3>Passport</h3><p>Original, valid for at least 6 months.</p></div>
+    <div class="card doc tilt"><div class="icon">📷</div><h3>Photo</h3><p>Recent passport size, white background.</p></div>
+    <div class="card doc tilt"><div class="icon">🪪</div><h3>CNIC Copy</h3><p>Clear copy of both sides.</p></div>
+  </div>
+</section>
+
+<!-- 10. TESTIMONIALS: replace these placeholders with real reviews -->
+<section class="section soft" id="testimonials">
+  <div class="title"><p class="arabic">آرَاءُ الْمُعْتَمِرِين</p><h2>Testimonials</h2><p>Sample layout. Real pilgrim reviews will appear here.</p></div>
+  <div class="grid grid-3">
+    <blockquote class="card quote tilt"><em>Sample review</em><div class="stars">★★★★★</div><p>[Pilgrim's words about the hotel and its distance from Haram]</p><cite>Pilgrim Name, City</cite></blockquote>
+    <blockquote class="card quote tilt"><em>Sample review</em><div class="stars">★★★★★</div><p>[Pilgrim's words about visa processing and flights]</p><cite>Pilgrim Name, City</cite></blockquote>
+    <blockquote class="card quote tilt"><em>Sample review</em><div class="stars">★★★★★</div><p>[Pilgrim's words about the guide and Ziyarat tour]</p><cite>Pilgrim Name, City</cite></blockquote>
+  </div>
+</section>
+
+<!-- 11. FAQ -->
+<section class="section" id="faq">
+  <div class="title"><p class="arabic">الْأَسْئِلَةُ الشَّائِعَة</p><h2>Frequently Asked Questions</h2></div>
+  <div class="faq">
+    <details><summary>How long does the Umrah visa take?</summary><p>Timing depends on current Saudi rules and your documents. Our team confirms it when you apply.</p></details>
+    <details><summary>Is the air ticket included?</summary><p>Yes, all three packages include a return air ticket.</p></details>
+    <details><summary>Can women travel for Umrah?</summary><p>Rules for women travelling without a mahram can change. Please contact us for the current requirements.</p></details>
+    <details><summary>Can I pay in instalments?</summary><p>Contact us on WhatsApp to discuss payment options.</p></details>
+    <details><summary>Which vaccinations are needed?</summary><p>Saudi health requirements are updated from time to time. Check the latest official advice before travel.</p></details>
+  </div>
+</section>
+
+<!-- 12. FOOTER -->
+<footer id="contact">
+  <div class="grid grid-3">
+    <div><h3>NOOR E HARAM Travels</h3><p class="arabic">نُورُ الْحَرَم</p><p>Umrah &amp; Hajj Services</p></div>
+    <div><h4>Office Address</h4><p>[Your office street address]<br>Multan, Punjab, Pakistan</p></div>
+    <div><h4>Contact</h4><p>Phone: <a href="tel:+923000000000">0300-0000000</a><br><a class="wa-link" target="_blank" rel="noopener">WhatsApp Us</a></p></div>
+  </div>
+  <p class="credits">Ziyarat photos from Wikimedia Commons (authors and licences): <span id="credits"></span></p>
+  <p class="copy">© 2026 NOOR E HARAM Travels</p>
+</footer>
+
+<a class="whatsapp-float wa-link" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#fff" stroke-width="1.8"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M8.5 8c0 4 3.5 7.5 7.5 7.5l1-1.8-2.5-1.2-1 1c-1.5-.6-2.4-1.5-3-3l1-1L10.3 7z" fill="#fff" stroke="none"/></svg>
+</a>
+
+<!-- Success popup -->
+<div class="modal" id="successModal" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+  <div class="modal-box">
+    <div class="check">✓</div>
+    <h3 id="popupTitle">JazakAllah! We will contact you on WhatsApp</h3>
+    <p>Tap below to send us your booking details.</p>
+    <a class="btn btn-green" id="sendWa" target="_blank" rel="noopener">Send on WhatsApp</a>
+    <button class="btn btn-gold" id="closeModal">Close</button>
+  </div>
+</div>
+
+<!-- Gallery lightbox -->
+<div class="modal" id="lightbox"><img id="lightboxImg" src="images/makkah.jpg" alt=""></div>
+
+<script src="script.js"></script>
+</body>
+</html>
